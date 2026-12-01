@@ -1,171 +1,97 @@
-<!-- ====================================================== -->
-<!-- VOLODYMYR CHORNYI                                      -->
-<!-- AI-DRIVEN TECHNICAL PROJECT MANAGER                     -->
-<!-- PROFESSIONAL PORTFOLIO / 2026                           -->
-<!-- DESIGN: DARK AI SAAS / CLOUD DANCER / TRUST VIOLET      -->
-<!-- ====================================================== -->
+<!-- Volodymyr Chornyi · GitHub profile -->
+<!-- Design: dark neutral + one lime accent (#C6F432). Images have -light variants for GitHub's light theme. -->
 
 <div align="center">
 
-<img width="100%" src="./assets/banners/banner-1.svg" alt="Volodymyr Chornyi"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/banner-1-light.svg">
+  <img width="100%" src="./assets/banners/banner-1.svg" alt="Volodymyr Chornyi · Technical project manager · AI agents · Automation"/>
+</picture>
 
-<img width="100%" height="5" src="./assets/banners/accent.svg" alt="Section banner"/>
+<p><strong>Product thinking · Agentic engineering · Business automation</strong></p>
 
-<h1>AI-Driven Technical Project Manager</h1>
-
-<h2>Product Thinking · Agentic Engineering · Business Automation</h2>
-
-
-
-<h3>🇺🇦 Ukrainian Combat Veteran &nbsp; / &nbsp; 🇵🇱 Warsaw, Poland</h3>
-
-<br>
+<p>🇺🇦 Ukrainian combat veteran &nbsp;·&nbsp; 🇵🇱 Based in Warsaw, Poland</p>
 
 <a href="https://www.linkedin.com/in/volodymyr-chornyi-a5714949/">
-<img height="32" src="./assets/banners/label-4.svg" alt="LinkedIn"/>
+<img height="40" src="./assets/banners/label-4.svg" alt="Let's connect on LinkedIn"/>
 </a>
 &nbsp;
 <a href="https://github.com/vchornyy12?tab=repositories">
-<img height="32" src="./assets/banners/label-5.svg" alt="Repositories"/>
+<img height="40" src="./assets/banners/label-5.svg" alt="Explore my repositories"/>
 </a>
 &nbsp;
 <a href="https://www.credly.com/users/volodymyr-chornyi.e875c830/badges/credly">
-<img height="32" src="./assets/banners/label-6.svg" alt="Credentials"/>
+<img height="40" src="./assets/banners/label-6.svg" alt="Credentials on Credly"/>
 </a>
 
-<br><br>
-
-<img height="32" src="./assets/banners/label-7.svg" alt="Section banner"/>
-<img height="32" src="./assets/banners/label-8.svg" alt="Section banner"/>
-<img height="32" src="./assets/banners/label-9.svg" alt="Section banner"/>
-
-<br>
-
-<img height="32" src="./assets/banners/label-10.svg" alt="Section banner"/>
+<p><sub>In IT since 2022 · 2.5 years in project management · 4 PMI courses on AI · Open to selected collaborations</sub></p>
 
 </div>
 
-<br>
+## Profile
 
-<!-- ====================================================== -->
-<!-- 01 / PROFESSIONAL PROFILE                              -->
-<!-- ====================================================== -->
+I'm a technical project manager who uses AI agents and automation in everyday delivery.
 
-<img width="100%" src="./assets/banners/banner-11.svg" alt="01 / Professional Profile"/>
+Since 2022 I have managed **6+ commercial projects** in fintech, AI SaaS, data analytics and e-commerce, covering the whole lifecycle: discovery, requirements, estimates and planning, then delivery and the client relationship.
 
-<br>
+In my daily work I use **AI agents, the Model Context Protocol (MCP) and n8n automation** for reporting, estimates and routine coordination.
 
-## Intelligence meets execution.
+I also build and launch my own products, which keeps me close to product discovery, technical implementation and real user feedback.
 
-I am an **AI-Driven Technical Project Manager** working at the intersection of business strategy, product development, engineering, and artificial intelligence.
+As a Ukrainian combat veteran, I bring leadership, accountability and decision-making under uncertainty.
 
-Working in IT since 2022, I have managed **6+ commercial projects** across Fintech, AI SaaS, Data Analytics, and E-commerce.
-
-My experience covers the full project lifecycle — from discovery, requirements gathering, estimation, and planning to implementation, delivery, and client relationships.
-
-I actively integrate **AI agents, Model Context Protocol (MCP), and workflow automation** into my daily work to improve operational efficiency, accelerate delivery, and support decision-making.
-
-Beyond project management, I build and launch my own digital products, gaining practical experience in product development, technical implementation, business validation, and user feedback.
-
-As a Ukrainian combat veteran, I bring experience in leadership, accountability, adaptability, and decision-making under uncertainty.
-
-<div align="center">
-
-<h2>Less bureaucracy. More value. Measurable impact.</h2>
-
-</div>
-
-<br>
-
-<!-- ====================================================== -->
-<!-- 02 / BUSINESS IMPACT                                   -->
-<!-- ====================================================== -->
-
-<img width="100%" src="./assets/banners/banner-12.svg" alt="02 / Business Impact"/>
-
-<br>
+## Business impact
 
 <table align="center" width="100%">
 <tr>
 <td width="50%" align="center" valign="top">
 
-<img width="400" src="./assets/banners/banner-13.svg" alt="6+"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/banners/banner-13-light.svg"><img width="320" src="./assets/banners/banner-13.svg" alt="6+"/></picture>
 
-<h2>Commercial IT Projects</h2>
-
+**Commercial IT projects**<br>
 Fintech · SaaS · Analytics · E-commerce
-
-<br><br>
 
 </td>
 <td width="50%" align="center" valign="top">
 
-<img width="400" src="./assets/banners/banner-14.svg" alt="~40%"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/banners/banner-14-light.svg"><img width="320" src="./assets/banners/banner-14.svg" alt="~40%"/></picture>
 
-<h2>Presales Optimization</h2>
-
-Reduction in presales time and costs
-
-<br><br>
+**Less presales time and cost**<br>
+AI-powered presales solution
 
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 
-<img width="400" src="./assets/banners/banner-15.svg" alt="~70%"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/banners/banner-15-light.svg"><img width="320" src="./assets/banners/banner-15.svg" alt="~70%"/></picture>
 
-<h2>Manual Effort Reduction</h2>
-
-AI-powered pharmaceutical documentation
-
-<br><br>
+**Less manual effort**<br>
+AI for pharmaceutical documentation
 
 </td>
 <td width="50%" align="center" valign="top">
 
-<img width="400" src="./assets/banners/banner-16.svg" alt="~40%"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/banners/banner-16-light.svg"><img width="320" src="./assets/banners/banner-16.svg" alt="~40%"/></picture>
 
-<h2>Reporting Accuracy</h2>
-
-Improvement in project reporting processes
-
-<br><br>
+**More accurate reporting**<br>
+Project tracking and reporting
 
 </td>
 </tr>
 </table>
 
-### Selected professional accomplishments
+Beyond these numbers: I **build and launch my own digital products**, and I **led technology deployments in operational defence environments**.
 
-| Initiative | Contribution & Outcome |
-| :--- | :--- |
-| **Commercial Delivery** | Managed 6+ commercial IT projects across multiple industries. |
-| **AI-Powered Presales** | Contributed to a solution that reduced presales time and costs by approximately 40%. |
-| **Pharmaceutical AI** | Worked on an AI solution that reduced manual documentation processing effort by approximately 70%. |
-| **Project Intelligence** | Improved tracking and reporting processes, increasing reporting accuracy by approximately 40%. |
-| **Digital Products** | Built and launched independent digital products, gaining hands-on product and engineering experience. |
-| **Defence Technology** | Led technology solution deployments in operational environments. |
+<sub>Figures are approximate outcomes from selected professional projects and initiatives.</sub>
 
-<sub>Figures represent approximate outcomes from selected professional projects and initiatives.</sub>
-
-<br>
-
-<!-- ====================================================== -->
-<!-- 03 / CORE COMPETENCIES                                 -->
-<!-- ====================================================== -->
-
-<img width="100%" src="./assets/banners/banner-17.svg" alt="03 / Core Competencies"/>
-
-<br>
+## Core competencies
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-<img width="100%" src="./assets/banners/banner-18.svg" alt="PROJECT &amp; DELIVERY"/>
-
-<br>
+**Project and delivery**
 
 - End-to-end project lifecycle
 - Project planning and budgeting
@@ -181,9 +107,7 @@ Improvement in project reporting processes
 </td>
 <td width="50%" valign="top">
 
-<img width="100%" src="./assets/banners/banner-19.svg" alt="PRODUCT &amp; BUSINESS"/>
-
-<br>
+**Product and business**
 
 - Product discovery
 - Requirements analysis
@@ -201,9 +125,7 @@ Improvement in project reporting processes
 <tr>
 <td width="50%" valign="top">
 
-<img width="100%" src="./assets/banners/banner-20.svg" alt="AI &amp; AUTOMATION"/>
-
-<br>
+**AI and automation**
 
 - Agentic workflows
 - Model Context Protocol
@@ -218,9 +140,7 @@ Improvement in project reporting processes
 </td>
 <td width="50%" valign="top">
 
-<img width="100%" src="./assets/banners/banner-21.svg" alt="TECHNICAL ENGINEERING"/>
-
-<br>
+**Technical engineering**
 
 - Frontend and backend development
 - REST APIs and integrations
@@ -236,73 +156,37 @@ Improvement in project reporting processes
 </tr>
 </table>
 
-<br>
+## AI and agentic engineering
 
-<!-- ====================================================== -->
-<!-- 04 / AI & AGENTIC ENGINEERING                          -->
-<!-- ====================================================== -->
-
-<img width="100%" src="./assets/banners/banner-22.svg" alt="04 / AI &amp; Agentic Engineering"/>
-
-<div align="center">
-
-<h2>Artificial intelligence as an operational layer.</h2>
-
-<p>Project intelligence · Agentic coding · Automation · Decision support</p>
-
-</div>
+The tools I use every day, and what I use them for.
 
 <table align="center" width="100%">
 <tr>
 <td width="33%" align="center" valign="top">
 
 <br>
+<img src="./assets/logos/claude.svg" width="56" height="56" alt="Claude"/>
 
-<img src="./assets/logos/claude.svg" width="90" height="90" alt="Claude"/>
-
-<h2>Claude Code</h2>
-
-Agentic Development
-
-<br>
-
-<img src="./assets/banners/label-24.svg" alt="Section banner"/>
-
-<br><br>
+**Claude Code**<br>
+Agentic development
 
 </td>
 <td width="33%" align="center" valign="top">
 
 <br>
+<img src="./assets/logos/openai.svg" width="56" height="56" alt="OpenAI"/>
 
-<img src="./assets/logos/openai.svg" width="90" height="90" alt="OpenAI"/>
-
-<h2>OpenAI Codex</h2>
-
-AI Software Engineering
-
-<br>
-
-<img src="./assets/banners/label-26.svg" alt="Section banner"/>
-
-<br><br>
+**OpenAI Codex**<br>
+AI software engineering
 
 </td>
 <td width="33%" align="center" valign="top">
 
 <br>
+<img src="./assets/logos/googlegemini.svg" width="56" height="56" alt="Gemini"/>
 
-<img src="./assets/logos/googlegemini.svg" width="90" height="90" alt="Gemini"/>
-
-<h2>Google Gemini</h2>
-
-Multimodal Intelligence
-
-<br>
-
-<img src="./assets/banners/label-28.svg" alt="Section banner"/>
-
-<br><br>
+**Google Gemini**<br>
+Multimodal work
 
 </td>
 </tr>
@@ -310,70 +194,34 @@ Multimodal Intelligence
 <td width="33%" align="center" valign="top">
 
 <br>
+<img src="./assets/logos/jetbrains.svg" width="56" height="56" alt="JetBrains"/>
 
-<img src="./assets/logos/jetbrains.svg" width="90" height="90" alt="JetBrains"/>
-
-<h2>JetBrains Junie</h2>
-
-Agentic Coding
-
-<br>
-
-<img src="./assets/banners/label-30.svg" alt="Section banner"/>
-
-<br><br>
+**JetBrains Junie**<br>
+Agentic coding
 
 </td>
 <td width="33%" align="center" valign="top">
 
 <br>
+<img src="./assets/logos/google.svg" width="56" height="56" alt="Google"/>
 
-<img src="./assets/logos/google.svg" width="90" height="90" alt="Google"/>
-
-<h2>Google Antigravity</h2>
-
-Agent-First Development
-
-<br>
-
-<img src="./assets/banners/label-32.svg" alt="Section banner"/>
-
-<br><br>
+**Google Antigravity**<br>
+Agent-first development
 
 </td>
 <td width="33%" align="center" valign="top">
 
 <br>
+<img src="./assets/logos/n8n.svg" width="56" height="56" alt="n8n"/>
 
-<img src="./assets/logos/n8n.svg" width="90" height="90" alt="n8n"/>
-
-<h2>n8n</h2>
-
-Workflow Automation
-
-<br>
-
-<img src="./assets/banners/label-34.svg" alt="Section banner"/>
-
-<br><br>
+**n8n**<br>
+Workflow automation
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-<br>
-
-<img height="32" src="./assets/banners/label-35.svg" alt="Section banner"/>
-<img height="32" src="./assets/banners/label-36.svg" alt="Section banner"/>
-<img height="32" src="./assets/banners/label-37.svg" alt="Section banner"/>
-
-</div>
-
-<br>
-
-## AI-Powered Project Management Architecture
+### How AI fits into project management
 
 ```mermaid
 flowchart TD
@@ -401,57 +249,38 @@ flowchart TD
     INT --> D["Decision Support"]
     INT --> W["Process Optimization"]
 
-    classDef primary fill:#121317,color:#F0EEE9,stroke:#6366F1,stroke-width:2px
-    classDef agent fill:#6366F1,color:#F0EEE9,stroke:#A78BFA
-    classDef automation fill:#121317,color:#FF782D,stroke:#FF782D
-    classDef integration fill:#121317,color:#F0EEE9,stroke:#2979FF
-    classDef outcome fill:#163D30,color:#F0EEE9,stroke:#737D45
+    classDef primary fill:#121317,color:#F0EEE9,stroke:#C6F432,stroke-width:2px
+    classDef tool fill:#121317,color:#F0EEE9,stroke:#3A3C44
+    classDef outcome fill:#C6F432,color:#0A0B0C,stroke:#C6F432
 
-    class PM,INT primary
-    class AI agent
-    class AUTO automation
-    class J,G,P,H integration
+    class PM,INT,AI primary
+    class AUTO,J,G,P,H tool
     class R,A,D,W outcome
 ```
 
-### Practical AI Applications
-
-| Area | Application |
+| Area | What AI does there |
 | :--- | :--- |
-| **Project Intelligence** | Aggregating and analyzing project information. |
-| **Workflow Automation** | Reducing repetitive management workflows. |
-| **Presales** | Estimation, discovery, proposals and prototyping. |
-| **Engineering** | Agentic coding and rapid technical validation. |
-| **Reporting** | Supporting project tracking and decision-making. |
-| **Product Development** | Accelerating MVP development and feedback cycles. |
+| **Project intelligence** | Aggregating and analyzing project information |
+| **Workflow automation** | Taking over repetitive management workflows |
+| **Presales** | Estimation, discovery, proposals and prototyping |
+| **Engineering** | Agentic coding and rapid technical validation |
+| **Reporting** | Project tracking and decision support |
+| **Product development** | Faster MVPs and feedback cycles |
 
-<sub>AI-generated outputs are subject to human review, validation, and appropriate data access controls.</sub>
+<sub>AI-generated outputs are subject to human review, validation and appropriate data access controls.</sub>
 
-<br>
-
-<!-- ====================================================== -->
-<!-- 05 / TECHNICAL ECOSYSTEM                               -->
-<!-- ====================================================== -->
-
-<img width="100%" src="./assets/banners/banner-38.svg" alt="05 / Technical Ecosystem"/>
-
-<div align="center">
-
-<h2>Understanding how digital products are actually built.</h2>
-
-</div>
-
+## Tools and technologies
 
 <table width="100%">
-<tr><td align="center" width="25%"><img src="./images/03-jira.svg" width="64" height="64" alt="Jira"/><br><strong>Jira</strong></td><td align="center" width="25%"><img src="./images/22-slack.svg" width="64" height="64" alt="Slack"/><br><strong>Slack</strong></td><td align="center" width="25%"><img src="./images/32-excel.svg" width="64" height="64" alt="Excel"/><br><strong>Excel</strong></td><td align="center" width="25%"><img src="./images/31-google-sheets.svg" width="64" height="64" alt="Google Sheets"/><br><strong>Google Sheets</strong></td></tr>
-<tr><td align="center" width="25%"><img src="./images/18-figma.svg" width="64" height="64" alt="Figma"/><br><strong>Figma</strong></td><td align="center" width="25%"><img src="./images/16-git.svg" width="64" height="64" alt="Git"/><br><strong>Git</strong></td><td align="center" width="25%"><img src="./images/06-intellij-idea.svg" width="64" height="64" alt="IntelliJ IDEA"/><br><strong>IntelliJ IDEA</strong></td><td align="center" width="25%"><img src="./images/17-vscode.svg" width="64" height="64" alt="VS Code"/><br><strong>VS Code</strong></td></tr>
-<tr><td align="center" width="25%"><img src="./images/07-java.svg" width="64" height="64" alt="Java"/><br><strong>Java</strong></td><td align="center" width="25%"><img src="./images/04-typescript.svg" width="64" height="64" alt="TypeScript"/><br><strong>TypeScript</strong></td><td align="center" width="25%"><img src="./images/05-angular.svg" width="64" height="64" alt="Angular"/><br><strong>Angular</strong></td><td align="center" width="25%"><img src="./images/01-html5.svg" width="64" height="64" alt="HTML5"/><br><strong>HTML5</strong></td></tr>
-<tr><td align="center" width="25%"><img src="./images/02-css3.svg" width="64" height="64" alt="CSS3"/><br><strong>CSS3</strong></td><td align="center" width="25%"><img src="./images/21-wordpress.svg" width="64" height="64" alt="WordPress"/><br><strong>WordPress</strong></td><td align="center" width="25%"><img src="./images/14-postman.svg" width="64" height="64" alt="Postman"/><br><strong>Postman</strong></td><td align="center" width="25%"><img src="./images/20-postgresql.svg" width="64" height="64" alt="PostgreSQL"/><br><strong>PostgreSQL</strong></td></tr>
-<tr><td align="center" width="25%"><img src="./images/09-sql.svg" width="64" height="64" alt="SQL"/><br><strong>SQL</strong></td></tr>
+<tr><td align="center" width="25%"><img src="./images/03-jira.svg" width="40" height="40" alt="Jira"/><br><strong>Jira</strong></td><td align="center" width="25%"><img src="./images/22-slack.svg" width="40" height="40" alt="Slack"/><br><strong>Slack</strong></td><td align="center" width="25%"><img src="./images/32-excel.svg" width="40" height="40" alt="Excel"/><br><strong>Excel</strong></td><td align="center" width="25%"><img src="./images/31-google-sheets.svg" width="40" height="40" alt="Google Sheets"/><br><strong>Google Sheets</strong></td></tr>
+<tr><td align="center" width="25%"><img src="./images/18-figma.svg" width="40" height="40" alt="Figma"/><br><strong>Figma</strong></td><td align="center" width="25%"><img src="./images/16-git.svg" width="40" height="40" alt="Git"/><br><strong>Git</strong></td><td align="center" width="25%"><img src="./images/06-intellij-idea.svg" width="40" height="40" alt="IntelliJ IDEA"/><br><strong>IntelliJ IDEA</strong></td><td align="center" width="25%"><img src="./images/17-vscode.svg" width="40" height="40" alt="VS Code"/><br><strong>VS Code</strong></td></tr>
+<tr><td align="center" width="25%"><img src="./images/07-java.svg" width="40" height="40" alt="Java"/><br><strong>Java</strong></td><td align="center" width="25%"><img src="./images/04-typescript.svg" width="40" height="40" alt="TypeScript"/><br><strong>TypeScript</strong></td><td align="center" width="25%"><img src="./images/05-angular.svg" width="40" height="40" alt="Angular"/><br><strong>Angular</strong></td><td align="center" width="25%"><img src="./images/01-html5.svg" width="40" height="40" alt="HTML5"/><br><strong>HTML5</strong></td></tr>
+<tr><td align="center" width="25%"><img src="./images/02-css3.svg" width="40" height="40" alt="CSS3"/><br><strong>CSS3</strong></td><td align="center" width="25%"><img src="./images/21-wordpress.svg" width="40" height="40" alt="WordPress"/><br><strong>WordPress</strong></td><td align="center" width="25%"><img src="./images/14-postman.svg" width="40" height="40" alt="Postman"/><br><strong>Postman</strong></td><td align="center" width="25%"><img src="./images/20-postgresql.svg" width="40" height="40" alt="PostgreSQL"/><br><strong>PostgreSQL</strong></td></tr>
+<tr><td align="center" width="25%"><img src="./images/09-sql.svg" width="40" height="40" alt="SQL"/><br><strong>SQL</strong></td></tr>
 </table>
 
 
-![Delivery approach](./assets/banners/section-6.svg)
+## Delivery approach
 
 I work with Scrum, Kanban, Waterfall and hybrid approaches, choosing the process around the project and its constraints.
 
@@ -466,23 +295,23 @@ I also build and launch independent digital products, combining product discover
 
 [Explore my repositories](https://github.com/vchornyy12?tab=repositories)
 
-![Leadership and defence technology](./assets/banners/section-7.svg)
+## Leadership and defence technology
 
 As a Ukrainian combat veteran, I have led military technology deployments in operational environments, translating frontline requirements into practical solutions and coordinating with defence contractors, volunteers and government agencies.
 
 This experience informs how I manage limited resources, changing requirements, accountability and decisions under uncertainty.
 
-![Languages](./assets/banners/section-8.svg)
+## Languages
 
 | Language | Proficiency |
 | :--- | :--- |
 | Ukrainian | Native |
+| Russian | Fluent |
 | English | B2 · Upper intermediate |
 | Polish | B1 · Intermediate |
 | German | A2 · Elementary |
-| Russian | Fluent |
 
-![Learning and credentials](./assets/banners/section-9.svg)
+## Learning and credentials
 
 Course completion and professional development, grouped by subject. Introduction to CPMAI is an introductory course completion certificate.
 
@@ -587,7 +416,7 @@ Codefinity · March 22, 2024
 
 <sub>CPMAI course completion certificate ID: 128480281568. The first two PMI images are course badge artwork; the linked Credly profile provides the personal credential context.</sub>
 
-![Let’s collaborate](./assets/banners/section-10.svg)
+## Let’s collaborate
 
 Based in Warsaw, Poland. Open to selected part-time and freelance collaborations in AI SaaS, automation, technical delivery, presales and product development.
 
