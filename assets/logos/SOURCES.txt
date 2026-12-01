@@ -1,0 +1,9 @@
+Technology logos from Simple Icons 14.0.0. Colors adapted for this profile.
+claude: https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/claude.svg
+openai: https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/openai.svg
+googlegemini: https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/googlegemini.svg
+jetbrains: https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/jetbrains.svg
+google: https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/google.svg
+n8n: https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/n8n.svg
+Brand names and marks belong to their owners. No affiliation implied.
+https://github.com/simple-icons/simple-icons/blob/14.0.0/DISCLAIMER.md
