@@ -23,6 +23,10 @@
 <a href="https://www.credly.com/users/volodymyr-chornyi.e875c830/badges/credly">
 <img height="40" src="./assets/banners/label-6.svg" alt="Credentials on Credly"/>
 </a>
+&nbsp;
+<a href="https://time24.pro">
+<img height="40" src="./assets/banners/label-7.svg" alt="time24.pro: GTD task manager that works with Claude and ChatGPT"/>
+</a>
 
 <p><sub>In IT since 2022 · 2.5 years in project management · 4 PMI courses on AI · Open to selected collaborations</sub></p>
 
